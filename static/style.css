@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #c7c4ca, #d0ced3);
+    color: white;
+}
+.landing-body, .upload-body, .result-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.landing-container, .upload-container, .result-container {
+    animation: fadeIn 2s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.start-btn, .upload-btn, .back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #9e9e9a;
+    color: #cbb8d7;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.start-btn:hover, .upload-btn:hover, .back-btn:hover {
+    background: #ffd700;
+    transform: scale(1.1);
+}
